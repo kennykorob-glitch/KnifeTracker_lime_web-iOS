@@ -302,20 +302,20 @@ body[data-fit="2"] input.in{padding:4px;font-size:15px}
 body[data-fit="2"] table.cost td,body[data-fit="2"] table.cost th{font-size:14px;padding:2px}
 body[data-fit="2"] .sum b{font-size:24px}
 
-body[data-fit="3"] #app{padding-top:4px;gap:3px}
-body[data-fit="3"] .card{padding:3px 6px}
-body[data-fit="3"] .mdesc{display:none}
-body[data-fit="3"] button.main{font-size:18px;padding:9px}
-body[data-fit="3"] .row>button,body[data-fit="3"] #app>button:not(.main){padding:3px;font-size:14px}
-body[data-fit="3"] .stepper button{width:30px;font-size:16px}
-body[data-fit="3"] .stepper .v{font-size:16px}
-body[data-fit="3"] .cell{height:30px;font-size:16px}
-body[data-fit="3"] .cr .c small{display:none}
-body[data-fit="3"] .plr .p{font-size:24px}
-body[data-fit="3"] .plr .n{font-size:12px}
-body[data-fit="3"] .wl{font-size:11px}
-body[data-fit="3"] .tgt button{padding:3px}
-body[data-fit="3"] input.in{padding:2px 6px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) #app{padding-top:4px;gap:3px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) .card{padding:3px 6px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) .mdesc{display:none}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) button.main{font-size:18px;padding:9px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) .row>button,body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) #app>button:not(.main){padding:3px;font-size:14px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) .stepper button{width:30px;font-size:16px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) .stepper .v{font-size:16px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) .cell{height:30px;font-size:16px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) .cr .c small{display:none}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) .plr .p{font-size:24px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) .plr .n{font-size:12px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) .wl{font-size:11px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) .tgt button{padding:3px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) input.in{padding:2px 6px}
 .fh{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
 .fh h2{margin:0}
 .fmt{display:flex;gap:6px}
@@ -341,7 +341,7 @@ body[data-fit="2"] .fh{margin-bottom:3px}
 .pts button.main{padding:13px;font-size:20px;letter-spacing:.04em}
 
 .col{display:flex;flex-direction:column;gap:8px}
-body[data-fit="3"] .cdesc{display:none}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) .cdesc{display:none}
 
 /* метание с двух рук: человечки на кнопках техники, четвёртый цвет графика */
 :root{--c4:#8a4f7d}
@@ -350,8 +350,8 @@ body[data-fit="3"] .cdesc{display:none}
 button.tfig{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:6px 2px;font-size:11px;font-weight:700;line-height:1.1;min-width:0}
 button.tfig svg{display:block;flex:none}
 body[data-fit="2"] button.tfig svg{width:30px;height:30px}
-body[data-fit="3"] button.tfig svg{width:24px;height:24px}
-body[data-fit="3"] button.tfig{padding:3px 2px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) button.tfig svg{width:24px;height:24px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) button.tfig{padding:3px 2px}
 button.tfig{position:relative}
 button.tfig.on::before{position:absolute;top:2px;right:5px;font-size:11px;line-height:1;margin:0}
 /* метание с двух рук: квадратики результата броска */
@@ -386,7 +386,7 @@ html{-webkit-text-size-adjust:100%;touch-action:manipulation}
 #app.setp{--sb:44px;--rb:46px;--rf:16px;--cpt:9px;--cpb:13px;--hm:6px;--gp:8px;--tb:80px;--tp:7px;--tbp:4px;--tsv:40px}
 body[data-fit="1"] #app.setp{--sb:40px;--rb:40px;--cpt:6px;--cpb:10px;--hm:4px;--gp:6px;--tb:74px;--tp:6px;--tbp:3px;--tsv:34px}
 body[data-fit="2"] #app.setp{--sb:36px;--rb:36px;--rf:15px;--cpt:4px;--cpb:7px;--hm:3px;--gp:4px;--tb:70px;--tp:5px;--tbp:3px;--tsv:30px}
-body[data-fit="3"] #app.setp{--sb:32px;--rb:32px;--rf:14px;--cpt:3px;--cpb:6px;--hm:2px;--gp:3px;--tb:60px;--tp:3px;--tbp:2px;--tsv:24px}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) #app.setp{--sb:32px;--rb:32px;--rf:14px;--cpt:3px;--cpb:6px;--hm:2px;--gp:3px;--tb:60px;--tp:3px;--tbp:2px;--tsv:24px}
 #app.setp{gap:var(--gp)}
 body[data-fit] #app.setp{gap:var(--gp)}
 /* блоки: сверху и снизу одинаковый воздух (кнопка отбрасывает тень вниз, поэтому снизу чуть больше) */
@@ -409,7 +409,7 @@ body[data-fit] #app.setp{gap:var(--gp)}
 #app.setp button.tfig:not(.tgb) span{display:flex;align-items:center;justify-content:center;min-height:2.3em;font-size:11px;line-height:1.1;text-align:center}
 /* пояснение под выбором: всегда одна строка, чтобы высота блока не менялась */
 #app.setp .mdesc{margin-top:6px;font-size:12px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-body[data-fit="3"] #app.setp .mdesc{display:none}
+body:is([data-fit="3"],[data-fit="4"],[data-fit="5"]) #app.setp .mdesc{display:none}
 /* крикет: три варианта лежат друг на друге, блок по высоте самого большого */
 .cvs{display:grid}.cv{grid-area:1/1;visibility:hidden}.cv.act{visibility:visible}
 .thrs.sized .thr{display:flex;justify-content:space-between;gap:8px}
@@ -921,6 +921,28 @@ input,textarea,select{font-size:16px!important}
   #rot svg{width:64px;height:64px;color:var(--acc)}
   #rot small{font-size:14px;font-weight:500;color:var(--mut)}
 }
+/* уровни 4 и 5: самые низкие экраны (iPhone SE/mini в Safari с панелями); остальное наследуется от уровня 3 */
+body[data-fit="4"] #app{padding-top:3px;padding-left:5px;padding-right:5px;gap:2px}
+body[data-fit="4"] #app.setp{--sb:28px;--rb:28px;--rf:13px;--cpt:2px;--cpb:4px;--hm:1px;--gp:2px;--tb:52px;--tp:2px;--tbp:1px;--tsv:22px}
+body[data-fit="4"] button.main{font-size:16px;padding:7px}
+body[data-fit="4"] .cell{height:26px;font-size:14px}
+body[data-fit="4"] .cr{padding:1px 0}
+body[data-fit="4"] .plr .p{font-size:20px}
+body[data-fit="4"] .stepper button{width:26px}
+body[data-fit="4"] .wl{display:none}
+body[data-fit="5"] #app{padding-top:2px;padding-left:4px;padding-right:4px;gap:1px}
+body[data-fit="5"] #app.setp{--sb:24px;--rb:24px;--rf:12px;--cpt:1px;--cpb:3px;--hm:0px;--gp:1px;--tb:44px;--tp:1px;--tbp:1px;--tsv:18px}
+body[data-fit="5"] button.main{font-size:15px;padding:5px}
+body[data-fit="5"] .cell{height:22px;font-size:13px}
+body[data-fit="5"] .cr{padding:0}
+body[data-fit="5"] .plr .p{font-size:17px}
+body[data-fit="5"] .stepper button{width:22px}
+body[data-fit="5"] .wl{display:none}
+body:is([data-fit="4"],[data-fit="5"]) .hint{display:none}
+@media (min-width:360px){body:is([data-fit="4"],[data-fit="5"]) .row>.card h2{min-height:1.35em}}
+
+body[data-fit="4"] .card>svg[role="img"]{max-height:118px}
+body[data-fit="5"] .card>svg[role="img"]{max-height:100px}
 </style>
 </head>
 <body>
@@ -1009,7 +1031,7 @@ function adBad(img){var box=img.parentNode;if(!box)return;var k=Array.prototype.
 function banner(m,keep){
  curM=m;var e=document.getElementById('adbar');if(!e){e=document.createElement('div');e.id='adbar';document.body.appendChild(e)}
  if(m===adMode&&!keep)return;adMode=m;clearInterval(adTimer);
- var hide=function(){e.style.display='none';e.innerHTML='';$.style.paddingBottom=''};
+ var hide=function(){e.style.display='none';e.innerHTML='';$.style.paddingBottom='';fit()};
  if(!m){hide();return}
  var z=m==='s'?AD.settings:AD.training;adList=live(z.banners);if(z.carousel)adList=adList.slice(0,AD.carouselCount); /* не больше carouselCount баннеров в карусели */
  if(!adList.length){hide();return}
@@ -1017,7 +1039,7 @@ function banner(m,keep){
  var cnt=ld('kt_adcnt',{}),n=cnt[m]|0,i=0;
  if(multi){i=(keep?Math.max(0,n-1):n)%adList.length;if(!keep){cnt[m]=n+1;sv('kt_adcnt',cnt)}}
  e.innerHTML='<div class="adb '+(m==='s'?'set':'trn')+'">'+adList.map(function(a){return '<img src="'+esc(absUrl(a.image))+'" alt="" draggable="false" onerror="adBad(this)">'}).join('')+'</div>';
- e.style.display='block';adShow(i);adPad();
+ e.style.display='block';adShow(i);adPad();fit();
  if(multi&&z.mode==='time')adTimer=setInterval(function(){adShow((adIdx+1)%adList.length)},z.seconds*1000)}
 /* полноэкранная реклама: видео из ads.json, кнопка «Закрыть» активируется через closeAfter секунд после старта видео */
 function showAd(cb){
@@ -1051,7 +1073,7 @@ function fit(on){
   var b=document.body;b.removeAttribute('data-fit');b.removeAttribute('data-tight');
   var th=$.querySelector('.thrs');
   if(th){th.classList.add('sized');th.style.setProperty('--sq','0px')}
-  if(fitOn){var n=0;while(n<3&&$.scrollHeight>$.clientHeight+1){n++;b.setAttribute('data-fit',n)}}
+  if(fitOn){var n=0;while(n<5&&$.scrollHeight>$.clientHeight+1){n++;b.setAttribute('data-fit',n)}}
   if(th){var s0=sizeSq(th);if(s0<64){b.setAttribute('data-tight','1');th.style.setProperty('--sq','0px');sizeSq(th)}}
 }
 /* кнопки результата (квадраты): сторона = min(ширина колонки, свободная высота / число рядов) */
