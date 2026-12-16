@@ -1114,7 +1114,7 @@ var THEME_OPTS=[['system','Как в системе'],['dark','Тёмная'],['
 function settings(){
   var d=document.createElement('div');d.className='mdl';
   function paint(){var p=window.themePref();d.querySelectorAll('button[data-th]').forEach(function(b){var on=b.dataset.th===p;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false')})}
-  d.innerHTML='<div class="mbox"><b class="mt">Настройки</b><div class="mm">Тема оформления</div><div class="mb">'+THEME_OPTS.map(function(o){return '<button data-th="'+o[0]+'">'+o[1]+'</button>'}).join('')+(IOS&&!STANDALONE?'<button data-a2h="1">Установить на iPhone</button>':'')+'<button class="ghost" data-x="1">Закрыть</button></div></div>';
+  d.innerHTML='<div class="mbox"><b class="mt">Настройки</b><div class="mm" style="font-size:11px">Версия: iOS 3</div><div class="mm">Тема оформления</div><div class="mb">'+THEME_OPTS.map(function(o){return '<button data-th="'+o[0]+'">'+o[1]+'</button>'}).join('')+(IOS&&!STANDALONE?'<button data-a2h="1">Установить на iPhone</button>':'')+'<button class="ghost" data-x="1">Закрыть</button></div></div>';
   d.onclick=function(e){if(e.target===d){d.remove();return}var b=e.target.closest&&e.target.closest('button');if(!b)return;if(b.dataset.x){d.remove();return}if(b.dataset.a2h){d.remove();a2h();return}if(b.dataset.th){window.setTheme(b.dataset.th);paint()}};
   document.body.appendChild(d);paint()}
 function hub(){
@@ -1213,6 +1213,16 @@ function maybeA2H(){
   if(!IOS||STANDALONE||ld('kt_a2h',0))return;
   setTimeout(function(){if(SCR!=='hub'||document.querySelector('.mdl'))return;sv('kt_a2h',1);a2h()},900)}
 var _hub=hub;hub=function(){_hub.apply(this,arguments);maybeA2H()};
+/* ---- страховка: если после отрисовки что-то изменило высоту (шрифт, баннер, панели браузера), заново подгоняем раскладку ---- */
+(function(){
+  var pend=false;
+  function chk(){pend=false;try{if(fitOn&&$.scrollHeight>$.clientHeight+1&&document.body.getAttribute('data-fit')!=='5')fit()}catch(e){}}
+  function q(){if(!pend){pend=true;requestAnimationFrame(chk)}}
+  setInterval(q,500);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){fit()});
+  if(window.ResizeObserver){var ro=new ResizeObserver(q);ro.observe(document.body);ro.observe($)}
+  window.addEventListener('load',function(){setTimeout(fit,300)});
+})();
 var Shell={
   toHub:hub,results:showResults,share:shareRes,
   clearAll:function(){var n=resData().total;modal('Удалить все тренировки?','Будут удалены все сохранённые тренировки из всех разделов статистики (всего: '+n+'). Настройки тренировок сохранятся. Это нельзя отменить.',[{t:'Удалить всё',c:'dng',f:function(){['v3','timed','points','hands2'].forEach(function(k){if(MODS[k]&&MODS[k].clearHist)MODS[k].clearHist()});showResults()}},{t:'Отмена',c:'ghost'}])},
